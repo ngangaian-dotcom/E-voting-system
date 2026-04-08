@@ -1,0 +1,227 @@
+/* style.css */
+:root {
+    --iebc-purple: #4a148c;
+    /* Official deep purple */
+    --iebc-gold: #ffc107;
+    /* Accent gold */
+    --iebc-gray: #f8f9fa;
+    --text-dark: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--iebc-gray);
+    margin: 0;
+    color: var(--text-dark);
+}
+
+.container {
+    max-width: 450px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid var(--iebc-purple);
+    /* Brand accent top border */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: var(--iebc-purple);
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Form Elements */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    /* Prevents padding from breaking width */
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: var(--iebc-purple);
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 20, 140, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background-color: var(--iebc-purple);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #310d5e;
+}
+
+/* Links & Navigation */
+a {
+    text-decoration: none;
+    color: var(--iebc-purple);
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 15px;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: var(--iebc-gold);
+}
+
+.admin-link {
+    color: #666;
+    font-size: 0.9em;
+    text-align: center;
+    display: block;
+}
+
+/* Results Display Styling */
+.result-item {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Table Styles */
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.results-table th {
+    background-color: var(--iebc-purple);
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.results-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+/* Progress Bar for Visualizing Votes */
+.bar-container {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 10px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.bar-fill {
+    background-color: var(--iebc-gold);
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.5s ease-in-out;
+}
+
+.vote-count {
+    font-weight: bold;
+    color: var(--iebc-purple);
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    /* */
+    background-color: #f8f9fa;
+    /* */
+    margin: 0;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* The Watermark Layer */
+body::before {
+    /* We use a long string to ensure it covers the width, 
+       but the repeating nature is handled by the browser */
+    content: "VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE VOTE";
+    position: fixed;
+    top: -50%;
+    /* Start higher up to account for rotation */
+    left: -50%;
+    /* Start further left to account for rotation */
+    width: 200vw;
+    /* 200% of the viewport width */
+    height: 200vh;
+    /* 200% of the viewport height */
+    font-size: 60px;
+    /* Slightly smaller to fit more words */
+    font-weight: 900;
+    color: rgba(74, 20, 140, 0.04);
+    /* Subtle IEBC purple */
+    z-index: -1;
+    transform: rotate(-20deg);
+    pointer-events: none;
+    line-height: 1.2;
+    word-break: break-all;
+    /* Forces the text to wrap and fill all gaps */
+    display: block;
+    overflow: hidden;
+    user-select: none;
+}
+
+/* Official Verified Badge Styling */
+.verified-badge {
+    float: right;
+    background-color: #2e7d32;
+    /* Secure Green */
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Candidate alignment */
+.candidate {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Radio button size */
+.candidate input[type="radio"] {
+    transform: scale(1.2);
+}
+
+/* Hover effect */
+.candidate:hover {
+    background-color: #f0f4ff;
+}
+
+/* Selected effect */
+.candidate input[type="radio"]:checked+span {
+    font-weight: bold;
+    color: #2a5298;
+}
